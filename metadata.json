@@ -1,0 +1,7 @@
+{
+  "name": "Doner Bar",
+  "description": "Premium fast food experience at Dordoi Market with smart AI food recommendations and lightning-fast delivery to any container.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
